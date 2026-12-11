@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 .venv/
+retry.log
+retry-nohup.log
+retry_publish.sh
+STATUS.md
+submission.txt
