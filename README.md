@@ -40,10 +40,12 @@ to [plucklive.com](https://plucklive.com) and saves the full JSON to
    (free preview mirrors of `/api/v1/*`, 5 calls/day, no key).
 2. **MCP `tools/list`** — `POST /api/mcp` (JSON-RPC, lists every tool).
 3. **x402 probe** — `GET /api/x402/extract-url-markdown?url=...` with no
-   payment attached. Paid endpoints cost $0.002–$0.05/call; without payment
-   the server answers **HTTP 402** with an x402 payment challenge — that 402
-   *is* the expected proof the endpoint is live. To actually pay, attach an
-   x402 client (USDC on Base) and retry with the `X-PAYMENT` header.
+   payment attached. Paid endpoints cost $0.002–$0.05/call (per Pluck's docs);
+   the live probe on 2026-12-11 returned **HTTP 200 with the site's HTML
+   shell**, not a 402 — this path appears to serve the SPA fallback, so the
+   402 challenge is documented but *not* verified by this run. The hook
+   scorer (200, real JSON) is the solid live proof here. To actually pay,
+   attach an x402 client (USDC on Base) and retry with the `X-PAYMENT` header.
 
 ## Live output (captured 2026-12-11)
 
