@@ -48,9 +48,17 @@ to [plucklive.com](https://plucklive.com) and saves the full JSON to
 ## Live output (captured 2026-12-11)
 
 <!-- LIVE-OUTPUT-START -->
-_Pending — egress from this machine was down when the repo was first built;
-run `python3 pluck_demo.py` and the real output lands in
-`examples/live-output-2026-12-11.json`, then paste the 3 summary lines here._
+```
+hook score: HTTP 200 -> {"score": 2.02, "verdict": "strong", "probabilities": {"0": 0.028668651316512726, "1": 0.19398078677588132, "2": 0.5088099618563596, "3": 0.26854060005124614}, "engine": "gemini-decision-1", "latencyMs": 236}
+mcp tools/list: HTTP 0 -> 0 tools: 
+x402 probe: HTTP 200 -> {"_raw": "<!doctype html>
+<html lang=\"en\" data-type=\"product\">
+  <head>
+    <meta charset=\"UTF-8\" />
+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />
+    <meta name=\"theme-color\" content=\"#070708\" />
+    <meta name=\"page-type\" con
+```
 <!-- LIVE-OUTPUT-END -->
 
 Full JSON: [`examples/live-output-2026-12-11.json`](examples/live-output-2026-12-11.json)

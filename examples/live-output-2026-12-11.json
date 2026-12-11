@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-11T03:38:37.231181+00:00",
+  "source": "https://plucklive.com",
+  "note": "Live output captured by pluck_demo.py — free preview + MCP tools/list + x402 402 probe (no payment sent).",
+  "score_hook": {
+    "endpoint": "https://plucklive.com/api/v1/score-hook?hook=Stop+scrolling+%E2%80%94+this+%2419+gadget+replaces+5+kitchen+tools.",
+    "http_status": 200,
+    "response": {
+      "score": 2.02,
+      "verdict": "strong",
+      "probabilities": {
+        "0": 0.028668651316512726,
+        "1": 0.19398078677588132,
+        "2": 0.5088099618563596,
+        "3": 0.26854060005124614
+      },
+      "engine": "gemini-decision-1",
+      "latencyMs": 236
+    }
+  },
+  "mcp_tools_list": {
+    "endpoint": "https://plucklive.com/api/mcp",
+    "http_status": 0,
+    "tool_count": 0,
+    "tools": [],
+    "raw": {
+      "_raw": "URLError: <urlopen error timed out>"
+    }
+  },
+  "x402_probe": {
+    "endpoint": "https://plucklive.com/api/x402/extract-url-markdown?url=https%3A%2F%2Fplucklive.com%2Fagents",
+    "http_status": 200,
+    "payment_challenge_headers": {
+      "X-Vercel-Id": "iad1::iad1::vwjj6-1796960424370-70f0a49fce81",
+      "X-Vercel-Cache": "MISS"
+    },
+    "response": {
+      "_raw": "<!doctype html>\n<html lang=\"en\" data-type=\"product\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#070708\" />\n    <meta name=\"page-type\" content=\"product\" />\n    <meta name=\"site-kind\" content=\"app\" />\n    <meta\n      name=\"description\"\n      content=\"Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 &amp; #2 generator, Chrome extension, and 23 x402/MCP APIs.\"\n    />\n    <meta property=\"og:title\" content=\"Pluck | TikTok Shop Compliance Guard &amp; 23 Ecommerce Agent APIs\" />\n    <meta\n      property=\"og:description\"\n      content=\"Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 &amp; #2 generator, Chrome extension, and 23 x402/MCP APIs.\"\n    />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:url\" content=\"https://plucklive.com/\" />\n    <meta property=\"og:image\" content=\"https://plucklive.com/og.png\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:title\" content=\"Pluck | TikTok Shop Compliance Guard &amp; 23 Ecommerce Agent APIs\" />\n    <meta\n      name=\"twitter:description\"\n      content=\"Free TikTok Shop US Compliance &amp; AHR Scanner, Creator 6-Strike Checker, Chrome Extension, and 23 x402/MPP/MCP APIs.\"\n    />\n    <meta name=\"twitter:image\" content=\"https://plucklive.com/og.png\" />\n    <title>Pluck | TikTok Shop Compliance Guard &amp; 23 Ecommerce APIs</title>\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\" />\n    <link rel=\"alternate\" type=\"application/json\" href=\"/openapi.json\" title=\"Pluck OpenAPI 3.1 Spec\" />\n    <link rel=\"alternate\" type=\"application/json\" href=\"/.well"
+    }
+  }
+}
