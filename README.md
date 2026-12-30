@@ -2,6 +2,8 @@
 
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+
 A minimal, runnable starter for building an e-commerce / TikTok Shop agent on
 [Pluck](https://plucklive.com) — 16 pay-per-call APIs (URL-to-Markdown, Shopify
 extract, SEO/GEO audit, TikTok hook scorer, script generator, objection
