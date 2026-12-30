@@ -84,3 +84,5 @@ LICENSE                  # MIT
 MIT — see [LICENSE](LICENSE).
 
 **Docs:** [Development guide](docs/DEVELOPMENT.md)
+
+**Docs:** [Troubleshooting](docs/TROUBLESHOOTING.md)
